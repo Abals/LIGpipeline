@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{27691995-41E3-45FF-B53A-0FD533661378}</ProjectGuid>
+    <RootNamespace>DcdTLMPrL</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>DcdTLMPrL</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)/../../lib\</OutDir>
+    <TargetName>$(ProjectName)d</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)/../../lib\</OutDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;CONVERTFISDI_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <Profile>true</Profile>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;CONVERTFISDI_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_VS;_DEBUG;DCDTLMPRL_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>$(ProjectDir)/../../include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <OutputFile>$(ProjectDir)/../../bin/$(ProjectName)d.dll</OutputFile>
+      <AdditionalLibraryDirectories>$(OutDir);</AdditionalLibraryDirectories>
+      <AdditionalDependencies>BaseARGd.lib;BaseALGd.lib;CMUtd.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <Profile>true</Profile>
+    </Link>
+    <PreBuildEvent>
+      <Command>if not exist "$(ProjectDir)/../../include/$(ProjectName)" mkdir "$(ProjectDir)/../../include/$(ProjectName)"
+xcopy  /S/Y "$(ProjectDir)*.h" "$(ProjectDir)/../../include/$(ProjectName)"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>xcopy  /S/Y "$(ProjectDir)/../../include\$(ProjectName)\*.h" "$(ProjectDir)/../../../COMMON/Algorithm/inc/$(ProjectName)\"
+xcopy  /S/Y "$(ProjectDir)/../../lib\$(TargetName).lib" "$(ProjectDir)/../../../COMMON/Algorithm/lib\"
+xcopy  /S/Y "$(ProjectDir)/../../bin\$(TargetName).dll" "$(ProjectDir)/../../../COMMON/Algorithm/bin\"
+xcopy  /S/Y "$(ProjectDir)/../../bin\$(TargetName).dll" "$(ProjectDir)/../../../../SZOII_COMMON/Algorithm"</Command>
+    </PostBuildEvent>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_VER_PROJECT_NAME=\"$(ProjectName)d\";_VER_PROJECT_DLL_NAME=\"$(ProjectName)d.dll\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>
+      </FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_VS;DCDTLMPRL_EXPORTS;NDEBUG;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>$(ProjectDir)/../../include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SupportJustMyCode>true</SupportJustMyCode>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <Optimization>MaxSpeed</Optimization>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <OutputFile>$(ProjectDir)/../../bin/$(ProjectName).dll</OutputFile>
+      <AdditionalLibraryDirectories>$(OutDir);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>BaseARG.lib;BaseALG.lib;CMUt.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PreBuildEvent>
+      <Command>if not exist "$(ProjectDir)/../../include/$(ProjectName)" mkdir "$(ProjectDir)/../../include/$(ProjectName)"
+xcopy  /S/Y "$(ProjectDir)*.h" "$(ProjectDir)/../../include/$(ProjectName)"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>xcopy  /S/Y "$(ProjectDir)/../../include\$(ProjectName)\*.h" "$(ProjectDir)/../../../COMMON/Algorithm/inc/$(ProjectName)\"
+xcopy  /S/Y "$(ProjectDir)/../../lib\$(TargetName).lib" "$(ProjectDir)/../../../COMMON/Algorithm/lib\"
+xcopy  /S/Y "$(ProjectDir)/../../bin\$(TargetName).dll" "$(ProjectDir)/../../../COMMON/Algorithm/bin\"
+xcopy  /S/Y "$(ProjectDir)/../../bin\$(TargetName).dll" "$(ProjectDir)/../../../../SZOII_COMMON/Algorithm"
+xcopy  /S/Y "$(ProjectDir)/../../lib\$(TargetName).pdb" "$(ProjectDir)/../../../../SZOII_COMMON/Algorithm"</Command>
+    </PostBuildEvent>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_VER_PROJECT_NAME=\"$(ProjectName)\";_VER_PROJECT_DLL_NAME=\"$(ProjectName).dll\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="External\abs_9vazeA6Z.h" />
+    <ClInclude Include="External\abs_y7I8E8Au.h" />
+    <ClInclude Include="External\abs_zYfRdslo.h" />
+    <ClInclude Include="External\asr_s32.h" />
+    <ClInclude Include="External\CKnownSignalFrameAnalysis.h" />
+    <ClInclude Include="External\CUnknownSignalFrameAnalysis.h" />
+    <ClInclude Include="External\FFTImplementationCallb_3Z3HHOw3.h" />
+    <ClInclude Include="External\FFTImplementationCallb_hc2hx20z.h" />
+    <ClInclude Include="External\FFTImplementationCallb_IjDmrRtZ.h" />
+    <ClInclude Include="External\FFTImplementationCallb_mnbn849A.h" />
+    <ClInclude Include="External\FFTImplementationCallb_oPUtbEmE.h" />
+    <ClInclude Include="External\FFTImplementationCallb_oQ5BHzth.h" />
+    <ClInclude Include="External\maximum_3cg5oZAS.h" />
+    <ClInclude Include="External\maximum_TLKWyfsW.h" />
+    <ClInclude Include="External\merge_block_CPHBW3le.h" />
+    <ClInclude Include="External\merge_block_L0bAiWmt.h" />
+    <ClInclude Include="External\merge_block_xme848dX.h" />
+    <ClInclude Include="External\merge_MPTqY3PZ.h" />
+    <ClInclude Include="External\merge_mptwV1V5.h" />
+    <ClInclude Include="External\merge_pow2_block_bfyXkynG.h" />
+    <ClInclude Include="External\merge_pow2_block_JIsqXBX9.h" />
+    <ClInclude Include="External\merge_tVOnukH3.h" />
+    <ClInclude Include="External\power_Radnkk02.h" />
+    <ClInclude Include="External\power_XfoDuJUq.h" />
+    <ClInclude Include="External\rtwtypes.h" />
+    <ClInclude Include="External\rt_hypotd.h" />
+    <ClInclude Include="External\sort_fLCQYkgW.h" />
+    <ClInclude Include="ParamResult.h" />
+    <ClInclude Include="config.h" />
+    <ClInclude Include="TLMFrameProc.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="External\abs_9vazeA6Z.cpp" />
+    <ClCompile Include="External\abs_y7I8E8Au.cpp" />
+    <ClCompile Include="External\abs_zYfRdslo.cpp" />
+    <ClCompile Include="External\asr_s32.cpp" />
+    <ClCompile Include="External\CKnownSignalFrameAnalysis.cpp" />
+    <ClCompile Include="External\CUnknownSignalFrameAnalysis.cpp" />
+    <ClCompile Include="External\FFTImplementationCallb_3Z3HHOw3.cpp" />
+    <ClCompile Include="External\FFTImplementationCallb_hc2hx20z.cpp" />
+    <ClCompile Include="External\FFTImplementationCallb_IjDmrRtZ.cpp" />
+    <ClCompile Include="External\FFTImplementationCallb_mnbn849A.cpp" />
+    <ClCompile Include="External\FFTImplementationCallb_oPUtbEmE.cpp" />
+    <ClCompile Include="External\FFTImplementationCallb_oQ5BHzth.cpp" />
+    <ClCompile Include="External\maximum_3cg5oZAS.cpp" />
+    <ClCompile Include="External\maximum_TLKWyfsW.cpp" />
+    <ClCompile Include="External\merge_block_CPHBW3le.cpp" />
+    <ClCompile Include="External\merge_block_L0bAiWmt.cpp" />
+    <ClCompile Include="External\merge_block_xme848dX.cpp" />
+    <ClCompile Include="External\merge_MPTqY3PZ.cpp" />
+    <ClCompile Include="External\merge_mptwV1V5.cpp" />
+    <ClCompile Include="External\merge_pow2_block_bfyXkynG.cpp" />
+    <ClCompile Include="External\merge_pow2_block_JIsqXBX9.cpp" />
+    <ClCompile Include="External\merge_tVOnukH3.cpp" />
+    <ClCompile Include="External\power_Radnkk02.cpp" />
+    <ClCompile Include="External\power_XfoDuJUq.cpp" />
+    <ClCompile Include="External\rt_hypotd.cpp" />
+    <ClCompile Include="External\sort_fLCQYkgW.cpp" />
+    <ClCompile Include="TLMFrameProc.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="DcdTLMPrL.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

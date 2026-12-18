@@ -1,0 +1,151 @@
+﻿  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\config.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\ParamResult.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\TLMFrameProc.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\abs_9vazeA6Z.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\abs_y7I8E8Au.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\abs_zYfRdslo.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\asr_s32.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\CKnownSignalFrameAnalysis.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\CUnknownSignalFrameAnalysis.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\FFTImplementationCallb_3Z3HHOw3.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\FFTImplementationCallb_hc2hx20z.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\FFTImplementationCallb_IjDmrRtZ.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\FFTImplementationCallb_mnbn849A.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\FFTImplementationCallb_oPUtbEmE.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\FFTImplementationCallb_oQ5BHzth.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\maximum_3cg5oZAS.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\maximum_TLKWyfsW.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\merge_block_CPHBW3le.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\merge_block_L0bAiWmt.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\merge_block_xme848dX.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\merge_MPTqY3PZ.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\merge_mptwV1V5.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\merge_pow2_block_bfyXkynG.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\merge_pow2_block_JIsqXBX9.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\merge_tVOnukH3.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\power_Radnkk02.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\power_XfoDuJUq.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\rtwtypes.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\rt_hypotd.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\External\sort_fLCQYkgW.h
+  30개 파일이 복사되었습니다.
+  abs_9vazeA6Z.cpp
+  abs_y7I8E8Au.cpp
+  abs_zYfRdslo.cpp
+  asr_s32.cpp
+  CKnownSignalFrameAnalysis.cpp
+  CUnknownSignalFrameAnalysis.cpp
+  FFTImplementationCallb_3Z3HHOw3.cpp
+  FFTImplementationCallb_hc2hx20z.cpp
+  FFTImplementationCallb_IjDmrRtZ.cpp
+  FFTImplementationCallb_mnbn849A.cpp
+  FFTImplementationCallb_oPUtbEmE.cpp
+  FFTImplementationCallb_oQ5BHzth.cpp
+  maximum_3cg5oZAS.cpp
+  maximum_TLKWyfsW.cpp
+  merge_block_CPHBW3le.cpp
+  merge_block_L0bAiWmt.cpp
+  merge_block_xme848dX.cpp
+  merge_MPTqY3PZ.cpp
+  merge_mptwV1V5.cpp
+  merge_pow2_block_bfyXkynG.cpp
+  코드를 생성하고 있습니다...
+  컴파일하고 있습니다...
+  merge_pow2_block_JIsqXBX9.cpp
+  merge_tVOnukH3.cpp
+  power_Radnkk02.cpp
+  power_XfoDuJUq.cpp
+  rt_hypotd.cpp
+  sort_fLCQYkgW.cpp
+  TLMFrameProc.cpp
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\TLMFrameProc.cpp(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\TLMFrameProc.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\config.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\config.h(20,1): warning C4067: 전처리기 지시문 다음에 예기치 않은 토큰이 있습니다. 줄 바꿈 문자가 필요합니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\BitViewData.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\BitData.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\BaseAlgorithm.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\BaseCommon.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\BaseCommon.h(22,1): warning C4005: '_VS': 매크로 재정의
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\TLMFrameProc.cpp : message : '_VS'의 이전 정의를 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\IParam.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\IParam.h(29,3): warning C4091: 'typedef __declspec(dllimport)': 변수를 선언하지 않으면 'Algorithm::IParam' 왼쪽은 무시됩니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\IResult.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\IResult.h(54,3): warning C4091: 'typedef __declspec(dllimport)': 변수를 선언하지 않으면 'Algorithm::IResult' 왼쪽은 무시됩니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\BaseAlgorithm.h(219,15): warning C4251: 'Algorithm::BaseAlgorithm::m_jt': class 'std::thread'에서는 class 'Algorithm::BaseAlgorithm'의 클라이언트에서 DLL 인터페이스를 사용하도록 지정해야 합니다.
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\VC\Tools\MSVC\14.29.30037\include\thread(37): message : 'std::thread' 선언을 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\BaseAlgorithm.h(224,14): warning C4251: 'Algorithm::BaseAlgorithm::MM': class 'std::mutex'에서는 class 'Algorithm::BaseAlgorithm'의 클라이언트에서 DLL 인터페이스를 사용하도록 지정해야 합니다.
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\VC\Tools\MSVC\14.29.30037\include\mutex(87): message : 'std::mutex' 선언을 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\BaseAlgorithm.h(229,29): warning C4251: 'Algorithm::BaseAlgorithm::m_TimeFlag': class 'std::chrono::duration<__int64,std::milli>'에서는 class 'Algorithm::BaseAlgorithm'의 클라이언트에서 DLL 인터페이스를 사용하도록 지정해야 합니다.
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\VC\Tools\MSVC\14.29.30037\include\chrono(536): message : 'std::chrono::duration<__int64,std::milli>' 선언을 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\ParamResult.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\config.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\config.h(22,1): warning C4067: 전처리기 지시문 다음에 예기치 않은 토큰이 있습니다. 줄 바꿈 문자가 필요합니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CommonTypeDefine.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\ParamResult.h(168,9): warning C4251: 'Algorithm::Shh_mm_ss::h': class 'std::chrono::duration<int,std::ratio<3600,1>>'에서는 struct 'Algorithm::Shh_mm_ss'의 클라이언트에서 DLL 인터페이스를 사용하도록 지정해야 합니다.
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\VC\Tools\MSVC\14.29.30037\include\chrono(539): message : 'std::chrono::duration<int,std::ratio<3600,1>>' 선언을 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\ParamResult.h(173,11): warning C4251: 'Algorithm::Shh_mm_ss::m': class 'std::chrono::duration<int,std::ratio<60,1>>'에서는 struct 'Algorithm::Shh_mm_ss'의 클라이언트에서 DLL 인터페이스를 사용하도록 지정해야 합니다.
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\VC\Tools\MSVC\14.29.30037\include\chrono(538): message : 'std::chrono::duration<int,std::ratio<60,1>>' 선언을 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\ParamResult.h(178,11): warning C4251: 'Algorithm::Shh_mm_ss::s': class 'std::chrono::duration<__int64,std::ratio<1,1>>'에서는 struct 'Algorithm::Shh_mm_ss'의 클라이언트에서 DLL 인터페이스를 사용하도록 지정해야 합니다.
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\VC\Tools\MSVC\14.29.30037\include\chrono(537): message : 'std::chrono::duration<__int64,std::ratio<1,1>>' 선언을 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\ParamResult.h(183,16): warning C4251: 'Algorithm::Shh_mm_ss::ms': class 'std::chrono::duration<__int64,std::milli>'에서는 struct 'Algorithm::Shh_mm_ss'의 클라이언트에서 DLL 인터페이스를 사용하도록 지정해야 합니다.
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\VC\Tools\MSVC\14.29.30037\include\chrono(536): message : 'std::chrono::duration<__int64,std::milli>' 선언을 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\BitViewData.h(164,12): warning C4251: 'Algorithm::CBitViewData::bitViewData': class 'std::vector<TypeDef::bit_type,std::allocator<TypeDef::bit_type>>'에서는 class 'Algorithm::CBitViewData'의 클라이언트에서 DLL 인터페이스를 사용하도록 지정해야 합니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CommonTypeDefine.h(115): message : 'std::vector<TypeDef::bit_type,std::allocator<TypeDef::bit_type>>' 선언을 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\BitViewData.h(170,12): warning C4251: 'Algorithm::CBitViewData::bitDataOutOfView': class 'std::vector<TypeDef::bit_type,std::allocator<TypeDef::bit_type>>'에서는 class 'Algorithm::CBitViewData'의 클라이언트에서 DLL 인터페이스를 사용하도록 지정해야 합니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CommonTypeDefine.h(115): message : 'std::vector<TypeDef::bit_type,std::allocator<TypeDef::bit_type>>' 선언을 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\BitViewData.h(176,12): warning C4251: 'Algorithm::CBitViewData::pBitDataBuff': class 'std::vector<TypeDef::bit_type,std::allocator<TypeDef::bit_type>>'에서는 class 'Algorithm::CBitViewData'의 클라이언트에서 DLL 인터페이스를 사용하도록 지정해야 합니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CommonTypeDefine.h(115): message : 'std::vector<TypeDef::bit_type,std::allocator<TypeDef::bit_type>>' 선언을 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CMUt\BitViewData.h(182,15): warning C4251: 'Algorithm::CBitViewData::inputFileName': class 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>'에서는 class 'Algorithm::CBitViewData'의 클라이언트에서 DLL 인터페이스를 사용하도록 지정해야 합니다.
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\VC\Tools\MSVC\14.29.30037\include\xstring(4905): message : 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>' 선언을 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\ParamResult.h(82,2): warning C4091: '__declspec(dllimport)': 변수를 선언하지 않으면 'Algorithm::SDcdTLMPrLP' 왼쪽은 무시됩니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\ParamResult.h(129,3): warning C4091: '__declspec(dllimport)': 변수를 선언하지 않으면 'Algorithm::SDcdTLMPrLR' 왼쪽은 무시됩니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\TLMFrameProc.cpp(253,1): warning C4273: 'Algorithm::createObject': dll 연결이 일치하지 않습니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\BaseAlgorithm.h(279,47): message : 'createObject'의 이전 정의를 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\TLMFrameProc.cpp(267,1): warning C4273: 'Algorithm::deleteObject': dll 연결이 일치하지 않습니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\BaseAlgorithm.h(284,36): message : 'deleteObject'의 이전 정의를 참조하십시오.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\CLogger.h(258,36): warning C4101: 'error' :참조되지 않은 지역 변수입니다.
+C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\include\BaseAlgorithm.h(84): message : 컴파일되는 함수 템플릿 인스턴스화 'void CLogger::log<>(const ELogLevel,const std::string &,const char *const ) noexcept'에 대한 참조를 확인하세요.
+  코드를 생성하고 있습니다...
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Enterprise\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(1363,5): warning MSB8012: TargetPath(C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\lib\DcdTLMPrLd.dll)이(가) Linker의 OutputFile 속성 값(C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\bin\DcdTLMPrLd.dll)과 일치하지 않습니다. 이로 인해 프로젝트가 잘못 빌드될 수 있습니다. 이를 수정하려면 $(OutDir), $(TargetName) 및 $(TargetExt) 속성 값이 %(Link.OutputFile)에 지정된 값과 일치해야 합니다.
+LINK : warning LNK4075: '/INCREMENTAL'이(가) '/PROFILE' 사양으로 인해 무시됩니다.
+abs_9vazeA6Z.obj : warning LNK4075: '/EDITANDCONTINUE'이(가) '/OPT:REF' 사양으로 인해 무시됩니다.
+     C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../lib\DcdTLMPrLd.lib 라이브러리 및 C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../lib\DcdTLMPrLd.exp 개체를 생성하고 있습니다.
+  DcdTLMPrL.vcxproj -> C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\lib\DcdTLMPrLd.dll
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\config.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\ParamResult.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\TLMFrameProc.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\abs_9vazeA6Z.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\abs_y7I8E8Au.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\abs_zYfRdslo.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\asr_s32.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\CKnownSignalFrameAnalysis.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\CUnknownSignalFrameAnalysis.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\FFTImplementationCallb_3Z3HHOw3.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\FFTImplementationCallb_hc2hx20z.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\FFTImplementationCallb_IjDmrRtZ.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\FFTImplementationCallb_mnbn849A.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\FFTImplementationCallb_oPUtbEmE.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\FFTImplementationCallb_oQ5BHzth.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\maximum_3cg5oZAS.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\maximum_TLKWyfsW.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\merge_block_CPHBW3le.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\merge_block_L0bAiWmt.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\merge_block_xme848dX.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\merge_MPTqY3PZ.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\merge_mptwV1V5.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\merge_pow2_block_bfyXkynG.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\merge_pow2_block_JIsqXBX9.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\merge_tVOnukH3.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\power_Radnkk02.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\power_XfoDuJUq.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\rtwtypes.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\rt_hypotd.h
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../include\DcdTLMPrL\External\sort_fLCQYkgW.h
+  30개 파일이 복사되었습니다.
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../lib\DcdTLMPrLd.lib
+  1개 파일이 복사되었습니다.
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../bin\DcdTLMPrLd.dll
+  1개 파일이 복사되었습니다.
+  C:\Users\LIG\Desktop\Moon\workspace\Git_repository\Final_SZOII\ASAE_GR\CFOA_DLL\src\DcdTLMPrL\/../../bin\DcdTLMPrLd.dll
+  1개 파일이 복사되었습니다.

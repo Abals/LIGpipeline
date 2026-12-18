@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="TLMFrameProc.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="External\abs_9vazeA6Z.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\abs_y7I8E8Au.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\abs_zYfRdslo.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\asr_s32.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\CKnownSignalFrameAnalysis.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\CUnknownSignalFrameAnalysis.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\FFTImplementationCallb_3Z3HHOw3.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\FFTImplementationCallb_hc2hx20z.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\FFTImplementationCallb_IjDmrRtZ.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\FFTImplementationCallb_mnbn849A.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\FFTImplementationCallb_oPUtbEmE.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\FFTImplementationCallb_oQ5BHzth.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\maximum_3cg5oZAS.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\maximum_TLKWyfsW.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\merge_block_CPHBW3le.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\merge_block_L0bAiWmt.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\merge_block_xme848dX.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\merge_MPTqY3PZ.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\merge_mptwV1V5.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\merge_pow2_block_bfyXkynG.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\merge_pow2_block_JIsqXBX9.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\merge_tVOnukH3.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\power_Radnkk02.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\power_XfoDuJUq.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\rt_hypotd.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+    <ClCompile Include="External\sort_fLCQYkgW.cpp">
+      <Filter>External</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="TLMFrameProc.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="config.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="ParamResult.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="External\abs_9vazeA6Z.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\abs_y7I8E8Au.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\abs_zYfRdslo.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\asr_s32.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\CKnownSignalFrameAnalysis.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\CUnknownSignalFrameAnalysis.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\FFTImplementationCallb_3Z3HHOw3.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\FFTImplementationCallb_hc2hx20z.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\FFTImplementationCallb_IjDmrRtZ.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\FFTImplementationCallb_mnbn849A.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\FFTImplementationCallb_oPUtbEmE.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\FFTImplementationCallb_oQ5BHzth.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\maximum_3cg5oZAS.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\maximum_TLKWyfsW.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\merge_block_CPHBW3le.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\merge_block_L0bAiWmt.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\merge_block_xme848dX.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\merge_MPTqY3PZ.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\merge_mptwV1V5.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\merge_pow2_block_bfyXkynG.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\merge_pow2_block_JIsqXBX9.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\merge_tVOnukH3.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\power_Radnkk02.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\power_XfoDuJUq.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\rt_hypotd.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\rtwtypes.h">
+      <Filter>External</Filter>
+    </ClInclude>
+    <ClInclude Include="External\sort_fLCQYkgW.h">
+      <Filter>External</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{6ee90972-8a29-4919-b4a1-8ea5308665ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{4c7d5c23-89f4-4e98-8d04-02430d725ac6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="External">
+      <UniqueIdentifier>{ab5a00e4-64df-4fee-8621-ef9cc6e038a4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="DcdTLMPrL.rc" />
+  </ItemGroup>
+</Project>
